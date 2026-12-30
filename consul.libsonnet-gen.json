@@ -1,0 +1,10 @@
+{
+  "description": "consul jsonnet library",
+  "groups": "consul.hashicorp.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/hashicorp/consul-k8s",
+    "crdPath": "control-plane/config/crd/bases",
+    "versionLimit": 4
+  }
+}
